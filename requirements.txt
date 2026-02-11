@@ -1,0 +1,10 @@
+openai>=1.0.0
+
+# MCP
+mcp>=1.0.0
+
+# Requêtes HTTP
+requests>=2.31.0
+
+# Variables d'environnement
+python-dotenv>=1.0.0
